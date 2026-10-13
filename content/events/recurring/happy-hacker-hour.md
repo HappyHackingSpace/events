@@ -1,7 +1,7 @@
 ---
 slug: "happy-hacker-hour"
 title: "Happy Hacker Hour"
-location: "Online"
+location: "Happy Hacking Space HQ (Diyarbakir)"
 ama: false
 photo: "https://github.com/HappyHackingSpace/events/releases/download/event-image-assets/002-2d0709ea5e45148d.png"
 cadence: "Monthly"
