@@ -157,6 +157,11 @@ const Page = ({ event }) => (
           {tt('{h}:{mm} {a}').render(new Date(event.start))}–
           {tt('{h}:{mm} {a}').render(new Date(event.end))}
         </Text>
+        {event.location && (
+          <Text sx={{ color: 'muted', fontSize: 2, display: 'block', mt: 1 }}>
+            📍 {event.location}
+          </Text>
+        )}
 
         <EventDescription html={event.html} />
 
